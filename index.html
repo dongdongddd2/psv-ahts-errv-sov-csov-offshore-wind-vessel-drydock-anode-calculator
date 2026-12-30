@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Offshore Wind SOV/CSOV Walk-to-Work, PSV, AHTS & ERRV DP2/DP3 Thruster & Hull Anode Calculator</title>
+  <meta name="description" content="Heavy countersunk vibration-proof DP azimuth/tunnel thruster Type II zincs and zero-cadmium HYAL hull/box-cooler castings from CathPro Foundry (Procureship ID 99430, SupplHi ID 100418702).">
+  <link rel="canonical" href="https://dongdongddd2.github.io/psv-ahts-errv-sov-csov-offshore-wind-vessel-drydock-anode-calculator/">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Offshore Wind SOV/CSOV Walk-to-Work, PSV, AHTS & ERRV DP2/DP3 Thruster & Hull Anode Calculator", "applicationCategory": "EngineeringApplication", "operatingSystem": "All", "url": "https://dongdongddd2.github.io/psv-ahts-errv-sov-csov-offshore-wind-vessel-drydock-anode-calculator/", "provider": {"@type": "Organization", "name": "Jiaozuo Huayu Magnesium Co., Ltd. (CathPro)", "url": "https://www.cathprocp.com", "email": "sales@cathprocp.com", "telephone": "+86-159-7878-1890"}}</script>
+  <style>
+    :root {
+      --bg: #f8fafc; --card: #ffffff; --ink: #0f172a; --muted: #475569;
+      --accent: #be185d; --border: #cbd5e1; --focus: #0b57d0;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg); color: var(--ink); line-height: 1.55; overflow-wrap: anywhere;
+    }
+    main { max-inline-size: 1080px; margin-inline: auto; padding: 1.15rem; }
+    header, section {
+      background: var(--card); border: 1px solid var(--border);
+      border-radius: 12px; padding: 1.15rem; margin-block-end: 1.15rem;
+    }
+    h1 { font-size: clamp(1.3rem, 2.5vw, 1.9rem); margin-block: 0 0.5rem; }
+    h2 { font-size: 1.15rem; margin-block: 0 0.75rem; }
+    .lead { color: var(--muted); margin-block: 0 0.75rem; }
+    .cta-bar { display: flex; flex-wrap: wrap; gap: 0.7rem; margin-block-start: 0.75rem; }
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center;
+      min-block-size: 48px; padding: 0.65rem 1.05rem; border-radius: 8px;
+      font-weight: 600; text-decoration: none; border: 1px solid transparent;
+      cursor: pointer; font-size: 1rem; max-inline-size: 100%; text-align: center;
+    }
+    .btn-primary { background: var(--accent); color: #fff; }
+    .btn-outline { background: #fff; color: var(--ink); border-color: #64748b; }
+    .table-wrapper {
+      overflow: auto; max-inline-size: 100%; container-type: inline-size;
+      border: 1px solid var(--border); border-radius: 8px;
+    }
+    table {
+      inline-size: 100%; border-collapse: separate; border-spacing: 0;
+      --label-2: "Specification"; --label-3: "Finished Gross Mass";
+      --label-4: "Packing (<=1,500 kg)"; --label-5: "CathPro Role";
+    }
+    caption { text-align: start; font-weight: 600; padding: 0.75rem; background: #f1f5f9; }
+    th, td { text-align: start; padding: 0.7rem 0.8rem; border-block-end: 1px solid #e2e8f0; }
+    thead { position: sticky; inset-block-start: 0; z-index: 1; background: #f1f5f9; }
+    tbody th { position: sticky; inset-inline-start: 0; background: #fff; font-weight: 600; }
+    @container (width < 600px) {
+      table, thead, tbody, tr, th, td { display: block; }
+      thead { display: none; }
+      tr { margin-block-end: 0.85rem; border: 1px solid var(--border); border-radius: 6px; }
+      tbody th { position: sticky; inset-block-start: 0; z-index: 2; background: #f8fafc; }
+      td:nth-child(2)::before { content: var(--label-2) ": "; font-weight: 600; }
+      td:nth-child(3)::before { content: var(--label-3) ": "; font-weight: 600; }
+      td:nth-child(4)::before { content: var(--label-4) ": "; font-weight: 600; }
+      td:nth-child(5)::before { content: var(--label-5) ": "; font-weight: 600; }
+    }
+    fieldset { border: 1px solid var(--border); border-radius: 8px; padding: 1rem; margin: 0 0 1rem; }
+    legend { font-weight: 700; padding-inline: 0.4rem; }
+    .field { display: flex; flex-direction: column; align-items: flex-start; gap: 0.25rem; margin-block-end: 1rem; }
+    label { font-weight: 600; padding: 10px 0; margin: -10px 0; }
+    input, select {
+      font: inherit; font-size: max(1rem, 1em); padding: 0.7rem;
+      min-block-size: 48px; inline-size: 100%; max-inline-size: 520px;
+      border: 1px solid #64748b; border-radius: 6px; background: #fff;
+    }
+    @media (pointer: coarse) {
+      input, select, .btn { min-block-size: 52px; }
+    }
+    input:focus-visible, select:focus-visible, .btn:focus-visible, .table-wrapper:focus-visible {
+      outline: 3px solid var(--focus); outline-offset: 2px;
+    }
+    input:user-invalid { border-color: #b91c1c; }
+    .hint { font-size: 0.9rem; color: var(--muted); }
+    .result-box {
+      background: #f1f5f9; border-inline-start: 4px solid var(--accent);
+      padding: 0.95rem; border-radius: 6px; margin-block-top: 0.9rem; font-weight: 600;
+    }
+    .notes { font-size: 0.92rem; color: var(--muted); padding-inline-start: 1.2rem; }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Offshore Wind SOV / CSOV, Platform Supply (PSV) & Anchor-Handling (AHTS) 5-Year Anode Calculator</h1>
+      <p class="lead">Heavy countersunk vibration-proof DP azimuth/tunnel thruster Type II zincs and zero-cadmium HYAL hull/box-cooler castings from CathPro Foundry (Procureship ID 99430, SupplHi ID 100418702).</p>
+      <div class="cta-bar">
+        <a class="btn btn-primary" id="wa-top" href="https://wa.me/8615978781890">WhatsApp Foundry: +86 159 7878 1890</a>
+        <a class="btn btn-outline" href="mailto:sales@cathprocp.com">Email BOQ: sales@cathprocp.com</a>
+        <a class="btn btn-outline" href="https://www.cathprocp.com/zinc-sacrificial-anodes.html">CathPro Official Datasheet</a>
+      </div>
+    </header>
+
+    <section aria-labelledby="calc-heading">
+      <h2 id="calc-heading">Interactive Finished-Gross-Weight &amp; Fumigation-Free Crate (&lt;= 1,500 kg) Calculator</h2>
+      <form id="mto-form" action="#calc-output" method="GET" aria-labelledby="calc-heading">
+        <fieldset>
+          <legend>Select CathPro Foundry SKU &amp; Project Quantity</legend>
+          <div class="field">
+            <label for="sku-select">CathPro Anode / CP SKU: <span aria-hidden="true">*</span></label>
+            <select id="sku-select" name="sku" required>
+              <option value="ZHC-42-II" data-mass="19.0" data-crate="70" selected>ZHC-42-II (19.0 kg)</option><option value="AL23-011" data-mass="25.4" data-crate="55">AL23-011 (25.4 kg)</option><option value="ZHS-42" data-mass="19.1" data-crate="70">ZHS-42 (19.1 kg)</option><option value="CP-AF-21" data-mass="23.4" data-crate="58">CP-AF-21 (23.4 kg)</option><option value="AL4-012" data-mass="4.4" data-crate="250">AL4-012 (4.4 kg)</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="qty-input">Required Quantity (pcs / sets / bags / meters): <span aria-hidden="true">*</span></label>
+            <input id="qty-input" name="qty" type="text" inputmode="numeric" pattern="[0-9]+" value="120" required aria-describedby="qty-help" enterkeyhint="next" autocorrect="off" autocapitalize="none" spellcheck="false">
+            <span id="qty-help" class="hint">Enter whole integer units (for example 120 castings or 1200 meters).</span>
+          </div>
+          <div class="field">
+            <label for="port-input">Destination Port or Chinese Drydock Gate (Optional):</label>
+            <input id="port-input" name="port" type="text" value="FOB Qingdao / Direct 151-China-Yard Gate" aria-describedby="port-help" enterkeyhint="done">
+            <span id="port-help" class="hint">20GP container consolidation (~24-27 metric tons); single export crate &lt;= 1,500 kg.</span>
+          </div>
+          <button type="submit" class="btn btn-primary">Calculate Gross Weight, Crates &amp; Direct RFQ</button>
+        </fieldset>
+      </form>
+      <div id="calc-output" class="result-box" role="status" aria-live="polite">
+        Ready: select SKU and quantity above to calculate finished gross weight and export crate count.
+      </div>
+      <div class="cta-bar">
+        <a class="btn btn-primary" id="wa-quote" href="https://wa.me/8615978781890">Send Calculated MTO via WhatsApp</a>
+        <a class="btn btn-outline" id="mail-quote" href="mailto:sales@cathprocp.com">Send Calculated MTO via Email</a>
+      </div>
+    </section>
+
+    <section aria-labelledby="sched-caption">
+      <div tabindex="0" role="region" aria-labelledby="sched-caption" class="table-wrapper">
+        <table>
+          <caption id="sched-caption">Verified CathPro Finished Gross Weight &amp; Export Packing Schedule</caption>
+          <thead>
+            <tr>
+              <th scope="col">CathPro SKU</th>
+              <th scope="col">Specification</th>
+              <th scope="col">Finished Gross Mass</th>
+              <th scope="col">Packing (&lt;=1,500 kg)</th>
+              <th scope="col">CathPro Role</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">ZHC-42-II</th><td>DP2/DP3 Azimuth & Retractable Thruster Countersunk Type II Zinc</td><td>19.0 kg</td><td>70 pcs / crate</td><td>Manufacturer</td></tr><tr><th scope="row">AL23-011</th><td>5-Year SOV / CSOV / PSV Underwater Hull Zero-Cd HYAL</td><td>25.4 kg</td><td>55 pcs / crate</td><td>Manufacturer</td></tr><tr><th scope="row">ZHS-42</th><td>AHTS Kort-Nozzle & Stern-Roller Heavy Weld-On Type II Zinc</td><td>19.1 kg</td><td>70 pcs / crate</td><td>Manufacturer</td></tr><tr><th scope="row">CP-AF-21</th><td>Roll-Stabilization & Water-Ballast Tank Long-Bar HYAL</td><td>23.4 kg</td><td>58 pcs / crate</td><td>Manufacturer</td></tr><tr><th scope="row">AL4-012</th><td>Box-Cooler Recess & Sea-Chest Strainer Zero-Cd HYAL Disc</td><td>4.4 kg</td><td>250 pcs / crate</td><td>Manufacturer</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section aria-labelledby="comp-heading">
+      <h2 id="comp-heading">International Compliance &amp; Scope Boundaries</h2>
+      <ul class="notes">
+        <li><strong>Manufacturer:</strong> Jiaozuo Huayu Magnesium Co., Ltd. (<strong>CathPro</strong>, Est. 2001) - ISO 9001 / 14001 / 45001, Procureship Supplier ID <code>99430</code>, SupplHi Vendor ID <code>100418702</code>.</li>
+        <li><strong>Gross-Weight &amp; Inspection Basis:</strong> All published masses are finished assembly gross weights. Every heat batch includes Spark OES EN 10204 3.1 certification; aluminum castings support 1/2, 1/3, and 1/4 cross-section inspection per DNV-RP-B401 / ISO 15589-2.</li>
+        <li><strong>DNV Certificate Scope:</strong> DNV Type Approval <code>TAS0000505</code> covers CathPro <code>HYAL</code> aluminum-zinc-indium sacrificial-anode alloy material only (finished-anode geometry and project installation assessed separately).</li>
+        <li><strong>US Customs &amp; Co-Loading Boundaries:</strong> All US-destination magnesium anodes are quoted strictly <code>FOB Qingdao</code> or <code>EXW Jiaozuo</code> (US AD/CVD duties and tariffs for importer of record's account). Co-loaded ICCP/monitoring items are supplied and documented under <code>Role: Supplier</code>. Exothermic weld powder is supplied strictly <code>EXW Jiaozuo</code> / <code>FCA</code> domestic DG warehouse only.</li>
+        <li><strong>Master Engineering Hub:</strong> <a href="https://dongdongddd2.github.io/cathpro-100-interactive-cp-calculators-global-master-directory/">Browse All 249+ CathPro Open Cathodic Protection Calculators</a> | <a href="https://www.cathprocp.com">www.cathprocp.com</a></li>
+      </ul>
+    </section>
+  </main>
+  <script>
+    (() => {
+      const form = document.getElementById("mto-form");
+      const sel = document.getElementById("sku-select");
+      const qtyInp = document.getElementById("qty-input");
+      const portInp = document.getElementById("port-input");
+      const outBox = document.getElementById("calc-output");
+      const waLink = document.getElementById("wa-quote");
+      const mailLink = document.getElementById("mail-quote");
+
+      qtyInp.addEventListener("input", () => {
+        qtyInp.setCustomValidity("");
+        qtyInp.removeAttribute("aria-invalid");
+      });
+      qtyInp.addEventListener("blur", () => {
+        if (qtyInp.value && !/^[0-9]+$/.test(qtyInp.value.trim())) {
+          qtyInp.setCustomValidity("Please enter a whole-number quantity.");
+          qtyInp.setAttribute("aria-invalid", "true");
+        }
+      });
+      qtyInp.addEventListener("invalid", () => {
+        qtyInp.setCustomValidity("Please enter a whole-number quantity.");
+        qtyInp.setAttribute("aria-invalid", "true");
+      });
+      function compute() {
+        const opt = sel.options[sel.selectedIndex];
+        const unitMass = parseFloat(opt.dataset.mass || "19.0");
+        const perCrate = parseInt(opt.dataset.crate || "70", 10);
+        const qty = Math.max(1, parseInt(qtyInp.value || "1", 10) || 1);
+        const dest = (portInp.value || "FOB Qingdao").trim();
+        const totalKg = (unitMass * qty).toFixed(1);
+        const crates = Math.max(1, Math.ceil(qty / perCrate));
+        const fcls = Math.max(1, Math.ceil(parseFloat(totalKg) / 25000.0));
+        const sku = opt.value;
+        const summary = "SKU: " + sku + " | Qty: " + qty + " | Finished Gross Weight: " + totalKg + " kg | Crates/Pallets (<=1,500 kg): " + crates + " | Est. 20GP FCLs: " + fcls + " | Delivery: " + dest;
+        outBox.textContent = summary;
+        const msg = "Hello CathPro Foundry, please quote " + summary + " (Ref: " + location.pathname + ")";
+        waLink.href = "https://wa.me/8615978781890?text=" + encodeURIComponent(msg);
+        mailLink.href = "mailto:sales@cathprocp.com?subject=" + encodeURIComponent("CathPro MTO RFQ - " + sku + " x " + qty) + "&body=" + encodeURIComponent(msg);
+      }
+      form.addEventListener("submit", (e) => {
+        e.preventDefault();
+        if (!form.reportValidity()) {
+          const firstInvalid = form.querySelector(":invalid");
+          if (firstInvalid) firstInvalid.focus();
+          return;
+        }
+        compute();
+      });
+      compute();
+    })();
+  </script>
+</body>
+</html>
